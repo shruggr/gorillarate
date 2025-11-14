@@ -1,0 +1,28 @@
+{
+  "name": "@shruggr/gorillarate",
+  "version": "0.1.0",
+  "description": "GorillaRate fee model for BSV transactions with UTXO incentives",
+  "main": "dist/GorillaRate.js",
+  "types": "dist/GorillaRate.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --loader ts-node/esm src/GorillaRate.test.ts"
+  },
+  "keywords": [
+    "bsv",
+    "bitcoin",
+    "fee",
+    "utxo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "@bsv/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@bsv/sdk": "^1.0.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
